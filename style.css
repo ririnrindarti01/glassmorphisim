@@ -1,0 +1,38 @@
+.container {
+    height:100vh;
+    display:grid;
+    place-items:center;
+    background: goldenrod;
+}
+.container .card {
+    width:280px;
+    height:400px;
+    border:2px solid #fff;
+    background: rgb(255,255,255,.2);
+    backdrop-filter: blur(10px);
+    color:#fff;
+    box-shadow: 5px 5px 10px rgb(0,0,0,.3);
+    display:grid;
+    place-items:center;
+}
+.container .card div {
+    text-align: center;
+}
+.container .card .btns {
+    margin-top:20px;
+    display:flex;
+    justify-content: space-between;
+    gap:20px;
+}
+.container .card .btns a {
+    padding:6px 10px;
+    text-decoration: none;
+    color:#fff;
+    border:1px solid #fff;
+    border-radius:3px;
+}
+.container .card .btns a:hover {
+    background: #fff;
+    color:goldenrod;
+    transition:.4s;
+}
